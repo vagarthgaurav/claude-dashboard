@@ -1,0 +1,12 @@
+[Unit]
+Description=Claude Dashboard Serial Updater
+After=network.target
+
+[Service]
+ExecStart=__UV_BIN__ run __SCRIPT__
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=10
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/usr/bin/python3 --version)",
+      "Bash(/usr/bin/python3 -c \"from PIL import Image; print\\('ok'\\)\")",
+      "Bash(/usr/bin/python3 -)",
+      "Bash(cp /tmp/claude_logo.h /home/vagarth/Arduino/claude_dashboard/claude_logo.h)",
+      "Bash(chmod +x /home/vagarth/Arduino/claude_dashboard/install.sh)",
+      "Bash(mkdir -p claude_dashboard systemd)",
+      "Bash(mv claude_dashboard.ino claude_logo.h claude_dashboard/)",
+      "Bash(mv claude-dashboard.service systemd/)"
+    ],
+    "additionalDirectories": [
+      "/tmp"
+    ]
+  }
+}
